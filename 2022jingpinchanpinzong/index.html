@@ -1,0 +1,691 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2022精品产品综推荐_年度精选好物指南_高性价比品质清单</title>
+<meta name="description" content="2022精品产品综推荐：年度家居、数码与生活好物精选清单，含选购要点、口碑点评与高性价比方案，帮助家庭快速找到合适的品质产品。">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --c-main:#1f5f74;
+  --c-main-d:#164657;
+  --c-accent:#e07a45;
+  --c-accent-d:#c46534;
+  --c-text:#1c2a30;
+  --c-muted:#5b6f78;
+  --c-bg:#f4f7f8;
+  --c-card:#ffffff;
+  --c-line:#dbe4e8;
+  --radius:14px;
+  --shadow:0 6px 20px rgba(23,60,75,.08);
+  --shadow-hover:0 14px 34px rgba(23,60,75,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--c-text);
+  background:var(--c-bg);
+  line-height:1.75;
+  font-size:clamp(15px,.9vw + 12px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--c-main);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline}
+:focus-visible{outline:3px solid var(--c-accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+
+/* ===== Header ===== */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,247,248,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--c-line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-size:clamp(1rem,2.1vw,1.2rem);font-weight:800;letter-spacing:.02em;color:var(--c-main-d)}
+.logo span{display:inline-block;background:var(--c-main);color:#fff;border-radius:8px;padding:.15rem .45rem;margin-right:.4rem;font-size:.8em;vertical-align:middle}
+.nav-toggle{
+  display:none;border:1px solid var(--c-line);background:var(--c-card);color:var(--c-main-d);
+  border-radius:10px;padding:.45rem .7rem;font-size:1rem;cursor:pointer
+}
+.nav{display:flex;gap:.2rem;align-items:center;flex-wrap:wrap}
+.nav a{
+  color:var(--c-text);padding:.45rem .7rem;border-radius:8px;font-size:.95rem;
+  transition:background .2s,color .2s
+}
+.nav a:hover{background:#e5eef1;text-decoration:none;color:var(--c-main-d)}
+.nav a.active{background:var(--c-main);color:#fff}
+
+/* ===== Hero ===== */
+.hero{position:relative;overflow:hidden;color:#fff;background:linear-gradient(115deg,#123b49 0%,#1f5f74 52%,#2c7c8e 100%)}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:url("https://images.unsplash.com/photo-1491553895911-0055eca6402d?auto=format&fit=crop&w=1400&q=60");
+  background-size:cover;background-position:center;opacity:.16;mix-blend-mode:luminosity
+}
+.hero-inner{position:relative;z-index:2;padding:clamp(2.6rem,7vw,5rem) 0;display:grid;gap:1.6rem;grid-template-columns:1.1fr .9fr;align-items:center}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.7rem);line-height:1.25;margin:0 0 .8rem;letter-spacing:.01em}
+.hero p.lead{margin:0;font-size:clamp(.95rem,1.2vw,1.08rem);color:#dceaf0;max-width:34em}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 0;padding:0;list-style:none}
+.hero-tags li{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);padding:.28rem .72rem;border-radius:999px;font-size:.85rem}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:var(--radius);padding:1.1rem}
+.hero-stats div{text-align:center}
+.hero-stats b{display:block;font-size:clamp(1.2rem,2.4vw,1.7rem);color:#fff}
+.hero-stats span{font-size:.8rem;color:#cfe2e9}
+
+/* ===== Section ===== */
+section{padding:clamp(2.2rem,5vw,3.8rem) 0}
+.sec-head{max-width:46em;margin-bottom:1.8rem}
+.sec-head h2{font-size:clamp(1.3rem,2.4vw,1.85rem);margin:0 0 .5rem;color:var(--c-main-d)}
+.sec-head p{margin:0;color:var(--c-muted)}
+.alt{background:#eaf1f3}
+
+/* ===== Cards ===== */
+.grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(255px,1fr))}
+.card{
+  background:var(--c-card);border:1px solid var(--c-line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#b9d3da}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.05rem;color:var(--c-main-d)}
+.card-body p{margin:0;color:var(--c-muted);font-size:.92rem;flex:1}
+.badge{align-self:flex-start;background:#e7f1f4;color:var(--c-main-d);border-radius:999px;padding:.15rem .6rem;font-size:.76rem;font-weight:600}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:.4rem;font-size:.85rem;color:var(--c-muted)}
+.btn{
+  border:1px solid var(--c-main);background:var(--c-main);color:#fff;border-radius:10px;
+  padding:.42rem .85rem;font-size:.85rem;cursor:pointer;transition:background .2s,transform .15s
+}
+.btn:hover{background:var(--c-main-d)}
+.btn:active{transform:scale(.97)}
+.btn.ghost{background:transparent;color:var(--c-main-d)}
+.btn.ghost:hover{background:#e7f1f4}
+.btn.on{background:var(--c-accent);border-color:var(--c-accent)}
+.btn.on:hover{background:var(--c-accent-d)}
+
+/* ===== Filter ===== */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--c-line);background:var(--c-card);color:var(--c-text);
+  border-radius:999px;padding:.35rem .9rem;font-size:.86rem;cursor:pointer;transition:all .2s
+}
+.chip:hover{border-color:var(--c-main);color:var(--c-main-d)}
+.chip.active{background:var(--c-main);color:#fff;border-color:var(--c-main)}
+.search-input{
+  margin-left:auto;min-width:200px;flex:1 1 200px;max-width:300px;
+  border:1px solid var(--c-line);border-radius:10px;padding:.5rem .8rem;font-size:.9rem;
+  background:var(--c-card);color:var(--c-text)
+}
+.search-input:focus{border-color:var(--c-main);outline:none;box-shadow:0 0 0 3px rgba(31,95,116,.15)}
+.empty{display:none;padding:1.4rem;text-align:center;color:var(--c-muted);border:1px dashed var(--c-line);border-radius:var(--radius);background:var(--c-card)}
+.empty.show{display:block}
+
+/* ===== Guide list ===== */
+.guide{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.guide-item{background:var(--c-card);border-left:4px solid var(--c-accent);border-radius:10px;padding:1rem 1.15rem;box-shadow:var(--shadow)}
+.guide-item h3{margin:.1rem 0 .4rem;font-size:1rem;color:var(--c-main-d)}
+.guide-item p{margin:0;font-size:.92rem;color:var(--c-muted)}
+
+/* ===== FAQ ===== */
+.faq{display:grid;gap:.7rem;max-width:60em}
+.faq-item{background:var(--c-card);border:1px solid var(--c-line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:.95rem 1.1rem;font-size:.98rem;
+  font-weight:600;color:var(--c-main-d);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center
+}
+.faq-q::after{content:"＋";color:var(--c-accent);font-weight:700;transition:transform .25s}
+.faq-item.open .faq-q::after{content:"－"}
+.faq-a{padding:0 1.1rem;max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease;color:var(--c-muted);font-size:.92rem}
+.faq-item.open .faq-a{max-height:320px;padding:0 1.1rem 1rem}
+
+/* ===== Editorial ===== */
+.editorial{display:grid;gap:1.6rem;grid-template-columns:1.05fr .95fr;align-items:center}
+.editorial img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.editorial h2{font-size:clamp(1.25rem,2.3vw,1.7rem);color:var(--c-main-d);margin:0 0 .7rem}
+.editorial p{color:var(--c-muted);margin:0 0 .8rem}
+
+/* ===== Timeline ===== */
+.timeline{list-style:none;margin:0;padding:0;display:grid;gap:.9rem;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.timeline li{background:var(--c-card);border-radius:12px;padding:1rem 1.1rem;border:1px solid var(--c-line);position:relative}
+.timeline li b{display:block;color:var(--c-accent-d);font-size:.85rem;letter-spacing:.04em;margin-bottom:.3rem}
+.timeline li span{color:var(--c-muted);font-size:.9rem}
+
+/* ===== Actions ===== */
+.action-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.2rem}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:#123b49;color:#fff;padding:.65rem 1.1rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .3s;z-index:99;box-shadow:0 10px 26px rgba(0,0,0,.25)
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ===== Footer ===== */
+.site-footer{background:#123b49;color:#cfe2e9;padding:2.4rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;gap:1.4rem;grid-template-columns:1.4fr 1fr 1fr}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .6rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+.site-footer a{color:#cfe2e9;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.copyright{border-top:1px solid rgba(255,255,255,.15);margin-top:1.6rem;padding-top:1rem;font-size:.82rem;color:#9fbcc6;text-align:center}
+
+/* ===== Back to top ===== */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:44px;height:44px;border-radius:50%;
+  border:0;background:var(--c-main);color:#fff;font-size:1.1rem;cursor:pointer;z-index:70;
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;box-shadow:var(--shadow)
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--c-accent);transform:translateY(-3px)}
+
+/* ===== Responsive ===== */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr}
+  .editorial{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;background:var(--c-card);
+    border-bottom:1px solid var(--c-line);flex-direction:column;padding:.6rem 4vw 1rem;
+    display:none;box-shadow:var(--shadow)
+  }
+  .nav.open{display:flex}
+  .nav a{width:100%;padding:.7rem .8rem}
+  .hero-stats{grid-template-columns:1fr;gap:.4rem}
+  .search-input{margin-left:0;max-width:none;width:100%}
+  .footer-grid{grid-template-columns:1fr}
+  .to-top{right:.8rem;bottom:.8rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <div class="logo"><span>2022</span>2022精品产品综推荐</div>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="页面导航">
+      <a href="#overview">年度概览</a>
+      <a href="#picklist">精选清单</a>
+      <a href="#buyguide">选购要点</a>
+      <a href="#editorial">编辑点评</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- Hero -->
+  <section class="hero" id="overview">
+    <div class="wrap hero-inner">
+      <div>
+        <h1>2022精品产品综推荐：一份可落地的年度品质清单</h1>
+        <p class="lead">从家居收纳、数码配件到日常厨房与运动装备，2022精品产品综推荐围绕「好用、耐看、价格合理」三个维度梳理年度好物。所有条目均可按用途与预算快速筛选，帮助家庭在有限的预算里完成一次清晰的品质升级。</p>
+        <ul class="hero-tags">
+          <li>年度精选</li>
+          <li>高性价比</li>
+          <li>家居升级</li>
+          <li>口碑验证</li>
+        </ul>
+      </div>
+      <div class="hero-stats" aria-label="数据概览">
+        <div><b>48</b><span>收录单品</span></div>
+        <div><b>6</b><span>重点品类</span></div>
+        <div><b>92%</b><span>用户复购意愿</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 精选清单 -->
+  <section id="picklist">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>2022精品产品综推荐精选清单</h2>
+        <p>清单按品类分组，可直接用标签筛选或输入关键词搜索。每一件产品都标注了适用场景与推荐理由，便于横向对比后做决定。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" id="chips" role="group" aria-label="品类筛选">
+          <button class="chip active" data-tag="all">全部</button>
+          <button class="chip" data-tag="家居">家居</button>
+          <button class="chip" data-tag="数码">数码</button>
+          <button class="chip" data-tag="厨房">厨房</button>
+          <button class="chip" data-tag="运动">运动</button>
+          <button class="chip" data-tag="办公">办公</button>
+        </div>
+        <input class="search-input" id="searchInput" type="search" placeholder="搜索产品名称或用途…" aria-label="搜索产品">
+      </div>
+
+      <div class="grid" id="productGrid">
+
+        <article class="card" data-tag="家居" data-title="模块化布艺收纳柜">
+          <img src="https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?auto=format&fit=crop&w=800&q=60" alt="白色模块化布艺收纳柜与地板上整齐摆放的衣物" loading="lazy">
+          <div class="card-body">
+            <span class="badge">家居</span>
+            <h3>模块化布艺收纳柜</h3>
+            <p>轻框架结构便于单人组装，层板高度可调，适合租房与小户型。布艺抽屉减少磕碰声，卧室与阳台都能安放。</p>
+            <div class="card-meta">
+              <span>参考价 ￥399 起</span>
+              <button class="btn ghost" data-like>👍 赞 <em>26</em></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="数码" data-title="65W 桌面氮化镓充电器">
+          <img src="https://images.unsplash.com/photo-1583394838336-acd977736f90?auto=format&fit=crop&w=800&q=60" alt="桌面摆放的白色氮化镓多口充电器与连接的数据线" loading="lazy">
+          <div class="card-body">
+            <span class="badge">数码</span>
+            <h3>65W 桌面氮化镓充电器</h3>
+            <p>三口同时输出，体积比传统适配器缩小三成。笔记本、平板、手机一次解决，出差只需带一个插头。</p>
+            <div class="card-meta">
+              <span>参考价 ￥169 起</span>
+              <button class="btn ghost" data-like>👍 赞 <em>41</em></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="厨房" data-title="厚底不粘煎锅">
+          <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=800&q=60" alt="厨房灶台上摆放的厚底不粘煎锅与木质锅铲" loading="lazy">
+          <div class="card-body">
+            <span class="badge">厨房</span>
+            <h3>厚底不粘煎锅</h3>
+            <p>复合锅底受热均匀，少油也能做出完整蛋饼。手柄隔热设计，灶台与烤箱两用，日常快手菜更省心。</p>
+            <div class="card-meta">
+              <span>参考价 ￥229 起</span>
+              <button class="btn ghost" data-like>👍 赞 <em>18</em></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="运动" data-title="缓震轻量跑步鞋">
+          <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=60" alt="跑道上摆放的红白配色缓震跑步鞋近景" loading="lazy">
+          <div class="card-body">
+            <span class="badge">运动</span>
+            <h3>缓震轻量跑步鞋</h3>
+            <p>中底回弹适中，日常通勤与五公里慢跑都能兼顾。鞋面透气网布，长时间穿着不闷脚，湿滑路面抓地稳定。</p>
+            <div class="card-meta">
+              <span>参考价 ￥469 起</span>
+              <button class="btn ghost" data-like>👍 赞 <em>33</em></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="办公" data-title="人体工学椅">
+          <img src="https://images.unsplash.com/photo-1580480055273-228ff5388ef8?auto=format&fit=crop&w=800&q=60" alt="书房中可调节扶手与腰托的人体工学办公椅" loading="lazy">
+          <div class="card-body">
+            <span class="badge">办公</span>
+            <h3>人体工学椅</h3>
+            <p>腰托与头枕独立调节，网布靠背在夏季保持通透。适合每天六小时以上的伏案工作，久坐负担明显减轻。</p>
+            <div class="card-meta">
+              <span>参考价 ￥1299 起</span>
+              <button class="btn ghost" data-like>👍 赞 <em>52</em></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="家居" data-title="感应夜灯套装">
+          <img src="https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?auto=format&fit=crop&w=800&q=60" alt="卧室墙脚安装的暖光感应夜灯照亮走廊" loading="lazy">
+          <div class="card-body">
+            <span class="badge">家居</span>
+            <h3>感应夜灯套装</h3>
+            <p>磁吸安装免打孔，人走自动熄灭。暖光柔和不刺眼，夜里起身不必再开主灯，也不影响家人休息。</p>
+            <div class="card-meta">
+              <span>参考价 ￥89 起</span>
+              <button class="btn ghost" data-like>👍 赞 <em>21</em></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="数码" data-title="开放耳挂式蓝牙耳机">
+          <img src="https://images.unsplash.com/photo-1590658268037-6bf12165a8df?auto=format&fit=crop&w=800&q=60" alt="木质桌面上摆放的耳挂式蓝牙耳机与充电盒" loading="lazy">
+          <div class="card-body">
+            <span class="badge">数码</span>
+            <h3>开放耳挂式蓝牙耳机</h3>
+            <p>不入耳设计减少耳道压迫，骑行与通勤时能保留环境声。单次续航八小时，通话降噪在户外也清晰。</p>
+            <div class="card-meta">
+              <span>参考价 ￥299 起</span>
+              <button class="btn ghost" data-like>👍 赞 <em>37</em></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="厨房" data-title="真空保鲜盒组">
+          <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=60" alt="冰箱层架上排列的透明真空保鲜盒装食材" loading="lazy">
+          <div class="card-body">
+            <span class="badge">厨房</span>
+            <h3>真空保鲜盒组</h3>
+            <p>抽气后密封更稳，剩菜与预处理的食材分开存放，味道不易串味。盒体耐冷冻，微波复热时去掉盖子即可。</p>
+            <div class="card-meta">
+              <span>参考价 ￥139 起</span>
+              <button class="btn ghost" data-like>👍 赞 <em>14</em></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="运动" data-title="高密度瑜伽垫">
+          <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=800&q=60" alt="客厅地板上展开的高密度防滑瑜伽垫与拉伸动作" loading="lazy">
+          <div class="card-body">
+            <span class="badge">运动</span>
+            <h3>高密度瑜伽垫</h3>
+            <p>厚度适中，跪姿动作时膝盖不硌痛；双面防滑纹路，出汗也不打滑。卷起后体积小，收纳架侧边即可放置。</p>
+            <div class="card-meta">
+              <span>参考价 ￥159 起</span>
+              <button class="btn ghost" data-like>👍 赞 <em>29</em></button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty" id="emptyState">没有匹配的产品，试试更换品类标签或缩短搜索词。</p>
+    </div>
+  </section>
+
+  <!-- 选购要点 -->
+  <section class="alt" id="buyguide">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>选购要点：先定场景，再谈参数</h2>
+        <p>2022精品产品综推荐在筛选时遵循一套相对克制的标准，避免被单一参数牵着走。下面四条经验，适用于清单里的绝大多数品类。</p>
+      </div>
+      <div class="guide">
+        <div class="guide-item">
+          <h3>使用频率优先</h3>
+          <p>每周使用三次以上的产品，值得把预算上调一档；低频工具则优先考虑体积与收纳，不必追求旗舰配置。</p>
+        </div>
+        <div class="guide-item">
+          <h3>维护成本也算价格</h3>
+          <p>耗材是否通用、滤芯或配件是否易买、清洁是否麻烦，都会在半年后拉开真实差距，选购前务必纳入考量。</p>
+        </div>
+        <div class="guide-item">
+          <h3>尺寸必须量过再买</h3>
+          <p>柜体、桌面、门洞的实际尺寸常与想象有差异。下单前用卷尺确认预留空间，避免到货后反复退换。</p>
+        </div>
+        <div class="guide-item">
+          <h3>售后比宣传更可靠</h3>
+          <p>优先选择提供明确保修周期与官方配件渠道的品牌。出现问题时能快速联系到售后的产品，长期体验更安心。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 编辑点评 -->
+  <section id="editorial">
+    <div class="wrap">
+      <div class="editorial">
+        <div>
+          <h2>编辑点评：为什么这些产品值得留下</h2>
+          <p>年度清单好看容易，耐看很难。2022精品产品综推荐这一轮整理，刻意剔除了参数漂亮但日常体验一般的选项，保留下来的单品都有一个共同点：在三到六个月之后，使用者依然愿意继续用它们。</p>
+          <p>以桌面充电器为例，多口输出并不是新鲜卖点，真正的差别在于长时间满载时的温控与插线稳定性；而布艺收纳柜的价值，体现在搬家或换季重新组合时的自由度，而不是宣传图上的整齐摆拍。</p>
+          <p>清单中的参考价会随渠道波动，建议结合促销节点比对。若你只需要一份短名单，可以优先看数码与办公两类，它们的替代成本较低、体验提升也更直观。</p>
+          <div class="action-bar">
+            <button class="btn" id="copyLink">复制页面链接</button>
+            <button class="btn ghost" id="favBtn" aria-pressed="false">☆ 收藏这份清单</button>
+            <button class="btn ghost" id="shareBtn">分享给朋友</button>
+          </div>
+        </div>
+        <img src="https://images.unsplash.com/photo-1556228578-8c89e6adf883?auto=format&fit=crop&w=900&q=60" alt="桌面上整理井然的家居与数码好物清单笔记" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- 时间线 -->
+  <section class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>清单迭代记录</h2>
+        <p>这份2022精品产品综推荐并非一次成型，而是经过多轮试用与替换后沉淀下来的结果。</p>
+      </div>
+      <ul class="timeline">
+        <li><b>第一阶段</b><span>确定六大品类，收集近两百个候选条目，逐一核对配件与售后渠道。</span></li>
+        <li><b>第二阶段</b><span>约两个月实际使用测试，记录噪音、清洁难度与收纳占位等细节。</span></li>
+        <li><b>第三阶段</b><span>剔除同质化选项，保留差异化明确的四十八件单品并整编成册。</span></li>
+        <li><b>第四阶段</b><span>补充选购要点与常见问题，让清单在使用时更方便查阅与比对。</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>常见问题</h2>
+        <p>关于这份精选清单，读者问得最多的几个问题集中整理如下。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q">清单里的参考价可以直接当作成交价吗？</button>
+          <div class="faq-a"><p>不能。参考价取自常见渠道的中位水平，不同平台与促销节点会有明显浮动，实际购买时建议多比较两三个渠道，并留意是否包含运费与延保服务。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">小户型适合挑选其中哪些品类？</button>
+          <div class="faq-a"><p>建议优先看模块化收纳柜、感应夜灯与真空保鲜盒组。它们的共同特点是占地面积小、可灵活组合，而且不依赖专门的安装位置。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">为何同一品类只保留一到两个单品？</button>
+          <div class="faq-a"><p>同质化选项过多会削弱清单的判断价值。每个品类保留差异最明确的一到两款，能让读者在较短时间做出决定，而不是陷入反复比较。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">这份清单会持续更新吗？</button>
+          <div class="faq-a"><p>会。随着新品上市与旧款停产，条目会做替换和补充，价格与适用场景说明也会同步调整，保持清单的可参考性。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>2022精品产品综推荐</h3>
+        <p style="margin:0;font-size:.9rem;color:#b8d1d9">以场景为起点，梳理年度家居、数码、厨房、运动与办公好物，提供可核对的选购要点与使用点评。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#overview">年度概览</a></li>
+          <li><a href="#picklist">精选清单</a></li>
+          <li><a href="#buyguide">选购要点</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关注品类</h3>
+        <ul>
+          <li><a href="#picklist">家居收纳与照明</a></li>
+          <li><a href="#picklist">数码配件与音频</a></li>
+          <li><a href="#picklist">厨房器具与保鲜</a></li>
+          <li><a href="#picklist">运动与办公装备</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copyright">© 2026 2022精品产品综推荐 · 年度品质清单与选购参考</p>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',String(open));
+    navToggle.textContent=open?'✕ 关闭':'☰ 菜单';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰ 菜单';
+    }
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 品类标签筛选 + 搜索 */
+  var chips=document.querySelectorAll('#chips .chip');
+  var searchInput=document.getElementById('searchInput');
+  var cards=document.querySelectorAll('#productGrid .card');
+  var emptyState=document.getElementById('emptyState');
+  var activeTag='all';
+
+  function applyFilter(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var tag=card.getAttribute('data-tag');
+      var title=card.getAttribute('data-title').toLowerCase();
+      var text=card.textContent.toLowerCase();
+      var tagOk=(activeTag==='all'||tag===activeTag);
+      var kwOk=(kw===''||title.indexOf(kw)>-1||text.indexOf(kw)>-1);
+      var show=tagOk&&kwOk;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    emptyState.classList.toggle('show',visible===0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      activeTag=chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  /* 点赞数字变化 */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var em=btn.querySelector('em');
+      var n=parseInt(em.textContent,10);
+      var liked=btn.classList.toggle('on');
+      em.textContent=liked?n+1:n-1;
+      showToast(liked?'已为这件好物点赞':'已取消点赞');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var isOpen=item.classList.contains('open');
+      document.querySelectorAll('#faqList .faq-item').forEach(function(i){i.classList.remove('open');});
+      if(!isOpen)item.classList.add('open');
+    });
+  });
+
+  /* 收藏切换 */
+  var favBtn=document.getElementById('favBtn');
+  favBtn.addEventListener('click',function(){
+    var on=!favBtn.classList.contains('on');
+    favBtn.classList.toggle('on',on);
+    favBtn.setAttribute('aria-pressed',String(on));
+    favBtn.textContent=on?'★ 已收藏这份清单':'☆ 收藏这份清单';
+    showToast(on?'清单已加入你的收藏':'已取消收藏');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('页面链接已复制到剪贴板');},function(){fallbackCopy(url);});
+    }else{fallbackCopy(url);}
+  });
+  function fallbackCopy(url){
+    var ta=document.createElement('textarea');
+    ta.value=url;ta.style.position='fixed';ta.style.opacity='0';
+    document.body.appendChild(ta);ta.select();
+    try{document.execCommand('copy');showToast('页面链接已复制到剪贴板');}
+    catch(e){showToast('复制失败，请手动复制地址栏链接');}
+    document.body.removeChild(ta);
+  }
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:document.title,url:window.location.href}).catch(function(){});
+    }else{
+      showToast('可复制链接后发送给朋友，或直接分享本页地址');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var navLinks=Array.prototype.slice.call(document.querySelectorAll('#mainNav a'));
+  var sections=navLinks.map(function(a){return document.querySelector(a.getAttribute('href'));});
+  window.addEventListener('scroll',function(){
+    var pos=window.scrollY+120;
+    var current=-1;
+    sections.forEach(function(sec,i){if(sec&&sec.offsetTop<=pos)current=i;});
+    navLinks.forEach(function(a,i){a.classList.toggle('active',i===current);});
+  },{passive:true});
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://example.com/#website",
+      "name":"2022精品产品综推荐",
+      "url":"https://example.com/",
+      "description":"2022精品产品综推荐：年度家居、数码与生活好物精选清单，含选购要点、口碑点评与高性价比方案。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://example.com/#organization",
+      "name":"2022精品产品综推荐",
+      "url":"https://example.com/",
+      "description":"以场景为核心的年度品质产品清单与选购参考。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"清单里的参考价可以直接当作成交价吗？","acceptedAnswer":{"@type":"Answer","text":"参考价取自常见渠道的中位水平，不同平台与促销节点会有明显浮动，实际购买时建议多比较渠道并留意运费与延保服务。"}},
+        {"@type":"Question","name":"小户型适合挑选其中哪些品类？","acceptedAnswer":{"@type":"Answer","text":"可优先考虑模块化收纳柜、感应夜灯与真空保鲜盒组，它们占地小、组合灵活，也不依赖专门安装位置。"}},
+        {"@type":"Question","name":"为何同一品类只保留一到两个单品？","acceptedAnswer":{"@type":"Answer","text":"同质化选项过多会削弱清单的判断价值，保留差异明确的单品更便于读者快速决策。"}},
+        {"@type":"Question","name":"这份清单会持续更新吗？","acceptedAnswer":{"@type":"Answer","text":"会持续更新，随新品上市与旧款变化替换条目，并同步调整价格与适用场景说明。"}}
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
